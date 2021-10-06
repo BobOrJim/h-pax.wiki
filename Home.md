@@ -1,1 +1,1 @@
-Welcome to the h-pax wiki!
+This is the h-pax repo (second milestone), that is built on top of the e-pax repo (first milestone)
